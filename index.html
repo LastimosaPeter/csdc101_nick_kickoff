@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111827">
+  <meta name="description" content="CSDC101 programming activity: play Nickelodeon Coding Kickoff, submit proof of completion, and generate a certificate.">
+  <title>CSDC101 Coding Kickoff Activity</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#activity">Skip to activity</a>
+
+  <header class="hero">
+    <div class="hero__grid" aria-hidden="true"></div>
+    <div class="shell hero__content">
+      <p class="eyebrow" id="courseLabel">CSDC101 · Fundamentals of Programming</p>
+      <h1>Play. Complete. Certify.</h1>
+      <p class="hero__lead">
+        Use basic programming logic to finish a successful round of <strong>Nickelodeon Coding Kickoff</strong>,
+        attach a screenshot as proof, and generate your completion certificate.
+      </p>
+      <div class="hero__chips" aria-label="Activity requirements">
+        <span>1 successful round</span>
+        <span>1 proof image</span>
+        <span>2 downloadable records</span>
+      </div>
+    </div>
+  </header>
+
+  <main id="activity" class="shell main-layout">
+    <ol class="steps" aria-label="Completion steps">
+      <li class="step step--active" data-step="play">
+        <span class="step__number">1</span>
+        <span><strong>Play</strong><small>Complete a round</small></span>
+      </li>
+      <li class="step" data-step="proof">
+        <span class="step__number">2</span>
+        <span><strong>Prove</strong><small>Add a screenshot</small></span>
+      </li>
+      <li class="step" data-step="certificate">
+        <span class="step__number">3</span>
+        <span><strong>Certify</strong><small>Download records</small></span>
+      </li>
+    </ol>
+
+    <section class="card game-card" aria-labelledby="gameHeading">
+      <div class="card__header card__header--split">
+        <div>
+          <p class="section-kicker">Interactive activity</p>
+          <h2 id="gameHeading">Nickelodeon Coding Kickoff</h2>
+        </div>
+        <div class="game-actions">
+          <button class="button button--secondary button--small" id="reloadGame" type="button">Restart game</button>
+          <button class="button button--secondary button--small" id="fullscreenGame" type="button">Full screen</button>
+        </div>
+      </div>
+
+      <div class="game-status" id="gameStatus" role="status" aria-live="polite">
+        <span class="status-dot status-dot--waiting"></span>
+        <span>Connecting to the game…</span>
+      </div>
+
+      <div class="game-frame-wrap" id="gameFrameWrap">
+        <iframe
+          id="gameFrame"
+          title="Nickelodeon Coding Kickoff game"
+          src="game/index.html"
+          allow="autoplay; fullscreen; gamepad"
+          sandbox="allow-scripts allow-same-origin allow-pointer-lock"
+          allowfullscreen
+        ></iframe>
+      </div>
+
+      <div class="game-help">
+        <p><strong>How completion is detected:</strong> the page listens for the game’s successful <code>onGameOver("win")</code> event.</p>
+        <p>Audio may begin only after your first click or tap because of browser autoplay rules.</p>
+      </div>
+    </section>
+
+    <section class="card completion-card" aria-labelledby="completionHeading">
+      <div class="card__header">
+        <p class="section-kicker">Completion record</p>
+        <h2 id="completionHeading">Generate your certificate</h2>
+        <p>Complete the game first. Then provide your details and a screenshot showing your finished round.</p>
+      </div>
+
+      <div class="completion-banner completion-banner--locked" id="completionBanner" aria-live="polite">
+        <div class="completion-banner__icon" aria-hidden="true">⌁</div>
+        <div>
+          <strong id="completionTitle">Certificate locked</strong>
+          <p id="completionMessage">A successful game round has not been detected yet.</p>
+        </div>
+      </div>
+
+      <form id="certificateForm" novalidate>
+        <div class="form-grid">
+          <label class="field">
+            <span>Full name</span>
+            <input id="studentName" name="studentName" type="text" autocomplete="name" maxlength="80" placeholder="e.g., Maria Santos" required>
+            <small>Use the name you want printed on the certificate.</small>
+          </label>
+
+          <label class="field">
+            <span>Section</span>
+            <input id="studentSection" name="studentSection" type="text" maxlength="40" placeholder="e.g., CSDC101 N1Am" required>
+            <small>Enter your complete class or section code.</small>
+          </label>
+        </div>
+
+        <label class="field field--upload" id="proofDropzone">
+          <span>Photo or screenshot proof</span>
+          <input id="proofImage" name="proofImage" type="file" accept="image/png,image/jpeg,image/webp" capture="environment" required>
+          <span class="upload-box">
+            <span class="upload-box__icon" aria-hidden="true">＋</span>
+            <span><strong>Select an image</strong><small>PNG, JPG, or WebP · maximum 12 MB</small></span>
+          </span>
+        </label>
+
+        <div class="proof-preview" id="proofPreview" hidden>
+          <img id="proofPreviewImage" alt="Selected proof preview">
+          <div>
+            <strong id="proofFileName"></strong>
+            <span id="proofFileDetails"></span>
+            <button class="text-button" id="removeProof" type="button">Remove image</button>
+          </div>
+        </div>
+
+        <label class="check-field">
+          <input id="attestation" type="checkbox" required>
+          <span>I confirm that the uploaded image is my own proof and that the information above is accurate.</span>
+        </label>
+
+        <div class="privacy-note">
+          <strong>Your image stays on your device.</strong>
+          <span>This static website does not upload or store the selected file. It uses the image only to create your downloadable proof receipt.</span>
+        </div>
+
+        <div class="form-actions">
+          <button class="button button--primary" id="generateCertificate" type="submit" disabled>
+            Generate completion records
+          </button>
+          <p class="form-hint" id="formHint">Finish the game and complete all required fields.</p>
+        </div>
+      </form>
+    </section>
+
+    <section class="card records-card" id="recordsSection" aria-labelledby="recordsHeading" hidden>
+      <div class="card__header card__header--split">
+        <div>
+          <p class="section-kicker">Ready to submit</p>
+          <h2 id="recordsHeading">Your completion records</h2>
+          <p>Download both files, then submit them through your instructor’s LMS or class submission channel.</p>
+        </div>
+        <span class="success-pill">Completed</span>
+      </div>
+
+      <div class="record-grid">
+        <article class="record">
+          <div class="record__preview record__preview--certificate">
+            <img id="certificatePreview" alt="Generated certificate preview">
+          </div>
+          <div class="record__body">
+            <h3>Certificate of Completion</h3>
+            <p>A landscape certificate containing the learner’s name, section, date, instructor, and unique record ID.</p>
+            <button class="button button--primary" id="downloadCertificate" type="button">Download certificate</button>
+          </div>
+        </article>
+
+        <article class="record">
+          <div class="record__preview record__preview--proof">
+            <img id="receiptPreview" alt="Generated proof receipt preview">
+          </div>
+          <div class="record__body">
+            <h3>Proof Receipt</h3>
+            <p>A submission-ready image containing the selected proof, completion time, student details, and matching record ID.</p>
+            <button class="button button--secondary" id="downloadReceipt" type="button">Download proof receipt</button>
+          </div>
+        </article>
+      </div>
+
+      <div class="submission-note">
+        <strong>Next step:</strong> upload both downloaded PNG files to the assignment provided by your instructor.
+      </div>
+    </section>
+
+    <details class="teacher-tools">
+      <summary>Teacher and deployment notes</summary>
+      <div class="teacher-tools__content">
+        <p>The course title, instructor name, institution, required wins, and file-size limit can be edited at the top of <code>app.js</code>.</p>
+        <button class="text-button" id="resetActivity" type="button">Reset this browser’s completion record</button>
+      </div>
+    </details>
+  </main>
+
+  <footer class="footer">
+    <div class="shell footer__content">
+      <p><strong id="footerCourse">CSDC101 · Fundamentals of Programming</strong><br><span id="footerIssuer">Ian Peter L. Lastimosa</span></p>
+      <p class="footer__notice">The included third-party game remains the property of its respective copyright owners. Confirm that you have permission before publishing or redistributing it.</p>
+    </div>
+  </footer>
+
+  <canvas id="certificateCanvas" width="1800" height="1273" hidden></canvas>
+  <canvas id="receiptCanvas" width="1600" height="1200" hidden></canvas>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

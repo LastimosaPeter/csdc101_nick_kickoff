@@ -1,0 +1,69 @@
+<config>
+
+	<!-- CHUNKS -->
+    <!-- Define bundles of folders and other chunks to load -->
+    
+    <chunks>
+    	<!-- EX
+    	<chunk id="chunk">
+			<pack>load_part_1</pack> - loads a folder in assets named "load_part_1"
+			<pack>load_part_2</pack> - loads a folder in assets named "load_part_2"
+			<chunk>other_chunk</chunk> - loads another chunk named "other_chunk" which will have its own list of folders in assets
+		</chunk>
+    	-->
+    	
+    	<chunk id="preload">
+    		<pack>preload</pack>
+    	</chunk>
+    	    	
+    	<chunk id="initial_sd">
+    		<pack>initial_universal</pack>
+    	</chunk>
+    	
+    	<chunk id="initial_hd">
+    		<pack>initial_universal</pack>
+    	</chunk>
+    	
+    	<chunk id="initial_audio_optional">
+    	</chunk>
+    	
+    	<chunk id="initial_audio_required">
+    	</chunk>
+    	
+    	<chunk id="gameplay_sd">
+    		<pack>gameplay_universal</pack>
+            <pack>gameplay_all</pack>
+    	</chunk>
+    	
+    	<chunk id="gameplay_hd">
+    		<pack>gameplay_universal</pack>
+            <pack>gameplay_all</pack>
+    	</chunk>
+    	
+    	<chunk id="gameplay_audio_optional">
+    		<chunk>gameplay_audio_required</chunk>
+    	</chunk>
+    	
+    	<chunk id="gameplay_audio_required">
+    		<pack>gameplay_audio_required</pack>
+    	</chunk>
+
+        <!-- CUSTOM CHUNKS -->
+        <chunk id="gameplay_spongebob">
+            <pack>gameplay_spongebob</pack>
+        </chunk>
+
+
+        <chunk id="gameplay_gameshakers">
+            <pack>gameplay_gameshakers</pack>
+        </chunk>
+
+
+        <chunk id="gameplay_tmnt">
+            <pack>gameplay_tmnt</pack>
+        </chunk>
+
+        <!-- END OF CHUNKS -->
+    </chunks>
+	
+</config>

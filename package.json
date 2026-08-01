@@ -1,0 +1,9 @@
+{
+  "name": "csdc101-coding-kickoff-completion-site",
+  "private": true,
+  "version": "1.0.0",
+  "description": "CSDC101 static programming game activity with local proof processing and certificate generation.",
+  "scripts": {
+    "dev": "npx serve ."
+  }
+}

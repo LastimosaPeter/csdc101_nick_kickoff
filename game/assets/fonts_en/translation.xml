@@ -1,0 +1,227 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<!--<translation attributes>-->
+<!-- defaultFont dictates the font (based on the id set in fonts.xml) that all fields will use unless fontId is specified within that field's individual tag.-->
+
+<!-- <Node Attributes> -->
+<!-- id is not Optional. It tells flash which text field to change. -->
+<!-- fontScale is Optional. It allows you to customize the size of the font used in this particular field. 1 is normal. 2 is double size. .5 is half size. Defaults to 1.-->
+<!-- fontName is Optional. It allows you to customize the font used in this particular field. Leave it out to use the default font (specified by defaultFont).-->
+<!-- offsetX is Optional. It allows you to move the text field a certain number of pixels on the X axis. Leave it out or use 0 if you don't want to move the text. -->
+<!-- offsetY is Optional. It allows you to move the text field a certain number of pixels on the Y axis. Leave it out or use 0 if you don't want to move the text.--> 
+
+<strings defaultFont="Basic">
+	<!--Preloader-->
+	<string id="loading"				fontName="Basic"	fontScale=".25"	offsetX="0" offsetY="0"><![CDATA[Loading]]></string>
+	<!--scarys-->
+	<string id="title"					fontName="Basic"	fontScale="1"	offsetX="0" offsetY="0"><![CDATA[Learn To Code]]></string>
+	<string id="tap_anywhere"			fontName="Basic"	fontScale=".2"	offsetX="0" offsetY="0"><![CDATA[Tap Anywhere to Play]]></string>
+	<string id="click_anywhere"			fontName="Basic"	fontScale=".2"	offsetX="0" offsetY="0"><![CDATA[Click Anywhere to Play]]></string>
+	<string id="tap_anywhere_again"		fontName="Basic"	fontScale=".55"	offsetX="0" offsetY="0"><![CDATA[Tap Anywhere to Play Again]]></string>
+	<string id="click_anywhere_again"	fontName="Basic"	fontScale=".55"	offsetX="0" offsetY="0"><![CDATA[Click Anywhere to Play Again]]></string>	
+	<string id="tap_anywhere_skip"		fontName="Basic"	fontScale=".55"	offsetX="0" offsetY="0"><![CDATA[Tap Anywhere to Skip]]></string>
+	<string id="click_anywhere_skip"	fontName="Basic"	fontScale=".55"	offsetX="0" offsetY="0"><![CDATA[Click Anywhere to Skip]]></string>	
+	<string id="play"					fontName="Basic"	fontScale="1"	offsetX="0" offsetY="0"><![CDATA[Play]]></string>
+	<string id="play_again"				fontName="Basic"	fontScale="1"	offsetX="0" offsetY="0"><![CDATA[Try Again]]></string>	
+	<string id="how_to_play"			fontName="Basic"	fontScale="1"	offsetX="0" offsetY="0"><![CDATA[How to Play]]></string>
+	<string id="next"					fontName="Basic"	fontScale="1"	offsetX="0" offsetY="0"><![CDATA[Next]]></string>
+	<string id="back"					fontName="Basic"	fontScale=".5"	offsetX="0" offsetY="0"><![CDATA[Back]]></string>
+	<string id="continue"				fontName="Basic"	fontScale="1"	offsetX="0" offsetY="0"><![CDATA[Continue]]></string>
+	<string id="close"					fontName="Basic"	fontScale="1"	offsetX="0" offsetY="0"><![CDATA[close]]></string>
+	<string id="printable"				fontName="Basic"	fontScale="1"	offsetX="0" offsetY="0"><![CDATA[Printable]]></string>
+	<string id="orientation_landscape"	fontName="Basic"	fontScale=".5"	offsetX="0" offsetY="0"><![CDATA[Please flip back to Landscape mode.]]></string>
+	<!--Game Buttons-->
+	<string id="yes"					fontName="Basic"	fontScale=".6"	offsetX="0" offsetY="0"><![CDATA[Yes]]></string>
+	<string id="no"						fontName="Basic"	fontScale=".6"	offsetX="0" offsetY="0"><![CDATA[No]]></string>
+	<!--Game Menu Screen-->
+	<string id="menu"					fontName="Basic"	fontScale=".65"	offsetX="0" offsetY="0"><![CDATA[Menu]]></string>
+	<!--Help Screen-->
+	<string id="help"					fontName="Basic"	fontScale=".65"	offsetX="0" offsetY="0"><![CDATA[Help]]></string>
+	<!--Quit Screen-->
+	<string id="quit"					fontName="Basic"	fontScale=".65"	offsetX="0" offsetY="0"><![CDATA[Quit]]></string>
+	<string id="quit_confirm_header"	fontName="Basic"	fontScale=".65"	offsetX="0" offsetY="0"><![CDATA[Really Quit?]]></string>
+	<!--End Screen-->
+	<string id="game_over"				fontName="Basic"	fontScale="1"	offsetX="0" offsetY="0"><![CDATA[Game Over (FPO)]]></string>
+	<!--Gameplay-->
+	<string id="level"					fontName="Basic"		fontScale=".7"	offsetX="0" offsetY="0"><![CDATA[Level]]></string>
+	<string id="score"					fontName="Basic"		fontScale=".7"	offsetX="0" offsetY="0"><![CDATA[Score:]]></string>
+	<string id="points"					fontName="body_font"	fontScale=".35"	offsetX="0" offsetY="0"><![CDATA[Points]]></string>
+	<string id="points_number"			fontName="body_font"	fontScale=".75"	offsetX="0" offsetY="0"><![CDATA[#]]></string>
+	<string id="miniscore"				fontName="Basic"		fontScale=".3"	offsetX="0" offsetY="0"><![CDATA[Score:]]></string>
+	<!-- Shop -->
+	<string id="buy"					fontName="Basic"	fontScale=".7"	offsetX="0" offsetY="0"><![CDATA[Buy]]></string>
+	<string id="shop"					fontName="Basic"	fontScale=".65"	offsetX="0" offsetY="0"><![CDATA[Shop]]></string>
+	<string id="currency"				fontName="Basic"	fontScale=".65"	offsetX="0" offsetY="0"><![CDATA[$]]></string>
+	<string id="next_rank"				fontName="Basic"	fontScale=".4"	offsetX="0" offsetY="0"><![CDATA[Next Rank:]]></string>
+	<string id="item_unowned"			fontName="Basic"	fontScale=".65"	offsetX="0" offsetY="0"><![CDATA[-]]></string>
+	<string id="item_name_default"		fontName="Basic"	fontScale=".65"	offsetX="0" offsetY="0"><![CDATA[Item Name]]></string>
+	<string id="item_name_sword"		fontName="Basic"	fontScale=".65"	offsetX="0" offsetY="0"><![CDATA[Master's Sword]]></string>
+	<string id="item_name_shield"		fontName="Basic"	fontScale=".65"	offsetX="0" offsetY="0"><![CDATA[Tower Shield]]></string>
+	<string id="item_name_candle"		fontName="Basic"	fontScale=".65"	offsetX="0" offsetY="0"><![CDATA[Azure Candle]]></string>
+	<string id="item_name_gloves"		fontName="Basic"	fontScale=".65"	offsetX="0" offsetY="0"><![CDATA[Gauntlets]]></string>
+	<string id="item_desc_default"		fontName="Basic"	fontScale=".5"	offsetX="0" offsetY="0"><![CDATA[Item Description]]></string>
+	<string id="item_desc_sword_1"		fontName="Basic"	fontScale=".5"	offsetX="0" offsetY="0"><![CDATA[Attacks deal +10% damage]]></string>
+	<string id="item_desc_sword_2"		fontName="Basic"	fontScale=".5"	offsetX="0" offsetY="0"><![CDATA[Attacks deal +20% damage]]></string>
+	<string id="item_desc_sword_3"		fontName="Basic"	fontScale=".5"	offsetX="0" offsetY="0"><![CDATA[Attacks deal +30% damage]]></string>
+	<string id="item_desc_shield_1"		fontName="Basic"	fontScale=".5"	offsetX="0" offsetY="0"><![CDATA[Block 10% of damage]]></string>
+	<string id="item_desc_shield_2"		fontName="Basic"	fontScale=".5"	offsetX="0" offsetY="0"><![CDATA[Block 20% of damage]]></string>
+	<string id="item_desc_shield_3"		fontName="Basic"	fontScale=".5"	offsetX="0" offsetY="0"><![CDATA[Block 30% of damage]]></string>
+	<string id="item_desc_candle_1"		fontName="Basic"	fontScale=".5"	offsetX="0" offsetY="0"><![CDATA[10 ft light radius]]></string>
+	<string id="item_desc_candle_2"		fontName="Basic"	fontScale=".5"	offsetX="0" offsetY="0"><![CDATA[15 ft light radius]]></string>
+	<string id="item_desc_candle_3"		fontName="Basic"	fontScale=".5"	offsetX="0" offsetY="0"><![CDATA[20 ft light radius]]></string>
+	<string id="item_desc_gloves_1"		fontName="Basic"	fontScale=".5"	offsetX="0" offsetY="0"><![CDATA[Carry light items]]></string>
+	<string id="item_desc_gloves_2"		fontName="Basic"	fontScale=".5"	offsetX="0" offsetY="0"><![CDATA[Carry heavy items]]></string>
+	<!-- Achievements -->
+	<string id="achievement_unlocked"			fontName="Basic"	fontScale=".2"	offsetX="0" offsetY="0"><![CDATA[ACHIEVEMENT UNLOCKED]]></string>
+	<string id="achievement_name_default"		fontName="Basic"	fontScale=".4"	offsetX="0" offsetY="0"><![CDATA[Achievement Name]]></string>
+	<string id="achievement_desc_default"		fontName="Basic"	fontScale=".4"	offsetX="0" offsetY="0"><![CDATA[Achievement Description]]></string>
+	<string id="achievement_name_level2"		fontName="Basic"	fontScale=".4"	offsetX="0" offsetY="0"><![CDATA[Level 2]]></string>
+	<string id="achievement_name_level5"		fontName="Basic"	fontScale=".4"	offsetX="0" offsetY="0"><![CDATA[Level 5]]></string>
+	<string id="achievement_name_score100"		fontName="Basic"	fontScale=".4"	offsetX="0" offsetY="0"><![CDATA[100]]></string>
+	<string id="achievement_name_score1000"		fontName="Basic"	fontScale=".4"	offsetX="0" offsetY="0"><![CDATA[1000]]></string>
+	<string id="achievement_name_codeunlocked"	fontName="Basic"	fontScale=".4"	offsetX="0" offsetY="0"><![CDATA[Code Mode]]></string>
+	<string id="achievement_name_firstplay"		fontName="Basic"	fontScale=".4"	offsetX="0" offsetY="0"><![CDATA[Baby Steps]]></string>
+	<string id="achievement_desc_level2"		fontName="Basic"	fontScale=".3"	offsetX="0" offsetY="0"><![CDATA[Reach level 2]]></string>
+	<string id="achievement_desc_level5"		fontName="Basic"	fontScale=".3"	offsetX="0" offsetY="0"><![CDATA[Reach level 5]]></string>
+	<string id="achievement_desc_score100"		fontName="Basic"	fontScale=".3"	offsetX="0" offsetY="0"><![CDATA[Get 100 points]]></string>
+	<string id="achievement_desc_score1000"		fontName="Basic"	fontScale=".3"	offsetX="0" offsetY="0"><![CDATA[Get 1000 points]]></string>
+	<string id="achievement_desc_codeunlocked"	fontName="Basic"	fontScale=".3"	offsetX="0" offsetY="0"><![CDATA[Use the code to unlock new game features]]></string>
+	<string id="achievement_desc_firstplay"		fontName="Basic"	fontScale=".3"	offsetX="0" offsetY="0"><![CDATA[Play the game once]]></string>
+
+
+	<string id="achievement_name_allpickups"			fontName="Basic"	fontScale=".2"	offsetX="0" offsetY="0"><![CDATA[All Pickups]]></string>
+	<string id="achievement_desc_allpickups"			fontName="Basic"	fontScale=".4"	offsetX="0" offsetY="0"><![CDATA[Collect 5 pickups in 1 level.]]></string>
+	<string id="achievement_name_defeatenemy"			fontName="Basic"	fontScale=".2"	offsetX="0" offsetY="0"><![CDATA[Defeat Enemy]]></string>
+	<string id="achievement_desc_defeatenemy"			fontName="Basic"	fontScale=".4"	offsetX="0" offsetY="0"><![CDATA[Defeat an enemy.]]></string>
+	<string id="achievement_name_escape"				fontName="Basic"	fontScale=".2"	offsetX="0" offsetY="0"><![CDATA[Escape!]]></string>
+	<string id="achievement_desc_escape"				fontName="Basic"	fontScale=".4"	offsetX="0" offsetY="0"><![CDATA[Beat a level.]]></string>
+	<string id="achievement_name_gameshakers"			fontName="Basic"	fontScale=".2"	offsetX="0" offsetY="0"><![CDATA[Game Shakers]]></string>
+	<string id="achievement_desc_gameshakers"			fontName="Basic"	fontScale=".4"	offsetX="0" offsetY="0"><![CDATA[Beat 6 Game Shaker levels.]]></string>
+	<string id="achievement_name_loop"					fontName="Basic"	fontScale=".2"	offsetX="0" offsetY="0"><![CDATA[Loop]]></string>
+	<string id="achievement_desc_loop"					fontName="Basic"	fontScale=".4"	offsetX="0" offsetY="0"><![CDATA[Use a for loop.]]></string>
+	<string id="achievement_name_peacemaker"			fontName="Basic"	fontScale=".2"	offsetX="0" offsetY="0"><![CDATA[Peacemaker]]></string>
+	<string id="achievement_desc_peacemaker"			fontName="Basic"	fontScale=".4"	offsetX="0" offsetY="0"><![CDATA[Don't attack enemies.]]></string>
+	<string id="achievement_name_runcode"				fontName="Basic"	fontScale=".2"	offsetX="0" offsetY="0"><![CDATA[Run Code]]></string>
+	<string id="achievement_desc_runcode"				fontName="Basic"	fontScale=".4"	offsetX="0" offsetY="0"><![CDATA[Run your code.]]></string>
+	<string id="achievement_name_spongebob"				fontName="Basic"	fontScale=".2"	offsetX="0" offsetY="0"><![CDATA[SpongeBob]]></string>
+	<string id="achievement_desc_spongebob"				fontName="Basic"	fontScale=".4"	offsetX="0" offsetY="0"><![CDATA[Beat 6 SpongeBob levels.]]></string>
+	<string id="achievement_name_tmnt"					fontName="Basic"	fontScale=".2"	offsetX="0" offsetY="0"><![CDATA[TMNT]]></string>
+	<string id="achievement_desc_tmnt"					fontName="Basic"	fontScale=".4"	offsetX="0" offsetY="0"><![CDATA[Beat 6 TMNT levels.]]></string>
+
+	<!--Leaderboard-->
+	<string id="you"					fontName="Basic"	fontScale="1"	offsetX="0" offsetY="0"><![CDATA[You:]]></string>
+	<string id="top"					fontName="Basic"	fontScale="1"	offsetX="0" offsetY="0"><![CDATA[Top]]></string>	
+	<string id="leaderboard"			fontName="Basic"	fontScale="1"	offsetX="0" offsetY="0"><![CDATA[High Scores]]></string>
+	<string id="submit_score"			fontName="Basic"	fontScale="1"	offsetX="0" offsetY="0"><![CDATA[Submit Score]]></string>
+	<!-- Debug Text -->			
+	<string id="debugtext"				fontName="Basic"	fontScale="1"	offsetX="0" offsetY="0"><![CDATA[THIS TEXT IS LOCALIZED!]]></string>
+
+
+	<string id="go"						fontName="body_font"	fontScale=".3"	offsetX="0" offsetY="0"><![CDATA[GO!]]></string>
+	<string id="reset"					fontName="body_font"	fontScale=".3"	offsetX="0" offsetY="0"><![CDATA[RESET]]></string>
+	<string id="methods"				fontName="body_font"	fontScale=".3"	offsetX="0" offsetY="0"><![CDATA[methods]]></string>
+	<string id="assembly"				fontName="body_font"	fontScale=".3"	offsetX="0" offsetY="0"><![CDATA[assembly]]></string>
+
+	<string id="start"					fontName="body_font"	fontScale=".3"	offsetX="0" offsetY="0"><![CDATA[start]]></string>
+	<string id="move_up"				fontName="body_font"	fontScale=".3"	offsetX="0" offsetY="0"><![CDATA[up]]></string>
+	<string id="move_down"				fontName="body_font"	fontScale=".3"	offsetX="0" offsetY="0"><![CDATA[down]]></string>
+	<string id="move_right"				fontName="body_font"	fontScale=".3"	offsetX="0" offsetY="0"><![CDATA[right]]></string>
+	<string id="move_left"				fontName="body_font"	fontScale=".3"	offsetX="0" offsetY="0"><![CDATA[left]]></string>
+	<string id="wait"					fontName="body_font"	fontScale=".3"	offsetX="0" offsetY="0"><![CDATA[wait]]></string>
+	<string id="repeat"					fontName="body_font"	fontScale=".3"	offsetX="0" offsetY="0"><![CDATA[loop]]></string>
+	<string id="attack"					fontName="body_font"	fontScale=".3"	offsetX="0" offsetY="0"><![CDATA[attack]]></string>
+
+	<string id="start_spawn"			fontName="body_font"	fontScale=".3"	offsetX="0" offsetY="0"><![CDATA[start]]></string>
+	<string id="move_up_spawn"			fontName="body_font"	fontScale=".3"	offsetX="0" offsetY="0"><![CDATA[up]]></string>
+	<string id="move_down_spawn"		fontName="body_font"	fontScale=".3"	offsetX="0" offsetY="0"><![CDATA[down]]></string>
+	<string id="move_right_spawn"		fontName="body_font"	fontScale=".3"	offsetX="0" offsetY="0"><![CDATA[right]]></string>
+	<string id="move_left_spawn"		fontName="body_font"	fontScale=".3"	offsetX="0" offsetY="0"><![CDATA[left]]></string>
+	<string id="wait_spawn"				fontName="body_font"	fontScale=".3"	offsetX="0" offsetY="0"><![CDATA[wait]]></string>
+	<string id="repeat_spawn"			fontName="body_font"	fontScale=".3"	offsetX="0" offsetY="0"><![CDATA[loop]]></string>
+	<string id="attack_spawn"			fontName="body_font"	fontScale=".3"	offsetX="0" offsetY="0"><![CDATA[attack]]></string>
+
+	<string id="tutorial_goal_portal"			fontName="body_font"	fontScale=".5"	offsetX="0" offsetY="-15"><![CDATA[Get to the<br>portal!]]></string>
+	<string id="tutorial_goal_pickups"			fontName="body_font"	fontScale=".5"	offsetX="0" offsetY="-15"><![CDATA[Get all the<br>pick-ups!]]></string>
+	<string id="tutorial_goal_enemies"			fontName="body_font"	fontScale=".4"	offsetX="0" offsetY="-15"><![CDATA[Beat all the<br>enemies!]]></string>
+
+	<string id="tutorial_method"		fontName="body_font"	fontScale=".25"	offsetX="0" offsetY="-15"><![CDATA[Drag a method<br>to the assembly<br>window.]]></string>
+	<string id="tutorial_drop"			fontName="body_font"	fontScale=".25"	offsetX="0" offsetY="-5"><![CDATA[Drop here!]]></string>
+	<string id="tutorial_parameter"		fontName="body_font"	fontScale=".25"	offsetX="0" offsetY="-5"><![CDATA[Tap to increase.]]></string>
+	<string id="tutorial_delete"		fontName="body_font"	fontScale=".25"	offsetX="0" offsetY="-10"><![CDATA[Drag a method off<br>to delete it.]]></string>
+	<string id="tutorial_go"			fontName="body_font"	fontScale=".25"	offsetX="0" offsetY="-10"><![CDATA[Tap GO to<br>run the methods.]]></string>
+	<string id="tutorial_attack"		fontName="body_font"	fontScale=".25"	offsetX="0" offsetY="-15"><![CDATA[Use an attack to<br>defeat enemies in a<br>1 space radius.]]></string>
+	<string id="tutorial_enemy_sb"		fontName="body_font"	fontScale=".25"	offsetX="0" offsetY="-15"><![CDATA[Move next to<br>the jellyfish,<br>but don't touch it!]]></string>
+	<string id="tutorial_enemy_gs"		fontName="body_font"	fontScale=".25"	offsetX="0" offsetY="-15"><![CDATA[Move next to<br>the dirt,<br>but don't touch it!]]></string>
+	<string id="tutorial_enemy_tm"		fontName="body_font"	fontScale=".25"	offsetX="0" offsetY="-15"><![CDATA[Move next to<br>the Kraang,<br>but don't touch it!]]></string>
+	<string id="tutorial_enemy_moving"	fontName="body_font"	fontScale=".25"	offsetX="0" offsetY="-10"><![CDATA[Avoid or attack<br>moving enemies.]]></string>
+	<string id="tutorial_pickup_0"		fontName="body_font"	fontScale=".25"	offsetX="0" offsetY="-10"><![CDATA[Collect all the<br>pick-ups.]]></string>
+	<string id="tutorial_pickup_1"		fontName="body_font"	fontScale=".25"	offsetX="0" offsetY="-15"><![CDATA[Remember to get<br>all the pickups!<br>Hint: Use a loop.]]></string>
+	<string id="tutorial_loop"			fontName="body_font"	fontScale=".25"	offsetX="0" offsetY="-15"><![CDATA[Use a loop!<br>It repeats the<br>commands inside it.]]></string>
+	<string id="tutorial_wait"			fontName="body_font"	fontScale=".25"	offsetX="0" offsetY="-15"><![CDATA[Use wait to wait for<br>an enemy to get out<br>of the way.]]></string>
+
+	<string id="level_select_header"	fontName="body_font"	fontScale=".4"	offsetX="0" offsetY="0"><![CDATA[Level Select]]></string>
+	<string id="level_select_continue"	fontName="body_font"	fontScale=".35"	offsetX="0" offsetY="0"><![CDATA[Continue]]></string>
+
+	<string id="help_method"			fontName="body_font"	fontScale=".375"	offsetX="0" offsetY="0"><![CDATA[Drag methods to assembly.]]></string>
+	<string id="help_pickup"			fontName="body_font"	fontScale=".375"	offsetX="0" offsetY="0"><![CDATA[Get all the pick-ups.]]></string>
+	<string id="help_enemy"				fontName="body_font"	fontScale=".375"	offsetX="0" offsetY="0"><![CDATA[Don't get hit by enemies!]]></string>
+	<string id="help_goal"				fontName="body_font"	fontScale=".375"	offsetX="0" offsetY="0"><![CDATA[Reach the goal.]]></string>
+
+	<string id="end_play_again"			fontName="body_font"	fontScale=".375"	offsetX="0" offsetY="0"><![CDATA[Play Again]]></string>
+	<string id="end_level_select"		fontName="body_font"	fontScale=".375"	offsetX="0" offsetY="0"><![CDATA[Level Select]]></string>
+	<string id="end_next_level"			fontName="body_font"	fontScale=".375"	offsetX="0" offsetY="0"><![CDATA[Next Level]]></string>
+	<string id="win_title"				fontName="body_font"	fontScale=".75"	offsetX="0" offsetY="0"><![CDATA[You Did It!]]></string>
+	<string id="lose_title"				fontName="body_font"	fontScale=".75"	offsetX="0" offsetY="0"><![CDATA[Game Over]]></string>
+
+	<string id="level_000"					fontName="body_font"	fontScale=".65"	offsetX="0" offsetY="0"><![CDATA[0]]></string>
+
+	<string id="level_sb_001"				fontName="body_font"	fontScale=".65"	offsetX="0" offsetY="0"><![CDATA[1]]></string>
+	<string id="level_sb_002"				fontName="body_font"	fontScale=".65"	offsetX="0" offsetY="0"><![CDATA[2]]></string>
+	<string id="level_sb_003"				fontName="body_font"	fontScale=".65"	offsetX="0" offsetY="0"><![CDATA[3]]></string>
+	<string id="level_sb_004"				fontName="body_font"	fontScale=".65"	offsetX="0" offsetY="0"><![CDATA[4]]></string>
+	<string id="level_sb_005"				fontName="body_font"	fontScale=".65"	offsetX="0" offsetY="0"><![CDATA[5]]></string>
+	<string id="level_sb_006"				fontName="body_font"	fontScale=".65"	offsetX="0" offsetY="0"><![CDATA[6]]></string>
+	<string id="level_sb_007"				fontName="body_font"	fontScale=".65"	offsetX="0" offsetY="0"><![CDATA[7]]></string>
+	<string id="level_sb_008"				fontName="body_font"	fontScale=".65"	offsetX="0" offsetY="0"><![CDATA[8]]></string>
+	<string id="level_sb_009"				fontName="body_font"	fontScale=".65"	offsetX="0" offsetY="0"><![CDATA[9]]></string>
+	<string id="level_sb_010"				fontName="body_font"	fontScale=".65"	offsetX="0" offsetY="0"><![CDATA[10]]></string>
+
+	<string id="level_gs_001"				fontName="body_font"	fontScale=".65"	offsetX="0" offsetY="0"><![CDATA[1]]></string>
+	<string id="level_gs_002"				fontName="body_font"	fontScale=".65"	offsetX="0" offsetY="0"><![CDATA[2]]></string>
+	<string id="level_gs_003"				fontName="body_font"	fontScale=".65"	offsetX="0" offsetY="0"><![CDATA[3]]></string>
+	<string id="level_gs_004"				fontName="body_font"	fontScale=".65"	offsetX="0" offsetY="0"><![CDATA[4]]></string>
+	<string id="level_gs_005"				fontName="body_font"	fontScale=".65"	offsetX="0" offsetY="0"><![CDATA[5]]></string>
+	<string id="level_gs_006"				fontName="body_font"	fontScale=".65"	offsetX="0" offsetY="0"><![CDATA[6]]></string>
+	<string id="level_gs_007"				fontName="body_font"	fontScale=".65"	offsetX="0" offsetY="0"><![CDATA[7]]></string>
+	<string id="level_gs_008"				fontName="body_font"	fontScale=".65"	offsetX="0" offsetY="0"><![CDATA[8]]></string>
+	<string id="level_gs_009"				fontName="body_font"	fontScale=".65"	offsetX="0" offsetY="0"><![CDATA[9]]></string>
+	<string id="level_gs_010"				fontName="body_font"	fontScale=".65"	offsetX="0" offsetY="0"><![CDATA[10]]></string>
+
+	<string id="level_tm_001"				fontName="body_font"	fontScale=".65"	offsetX="0" offsetY="0"><![CDATA[1]]></string>
+	<string id="level_tm_002"				fontName="body_font"	fontScale=".65"	offsetX="0" offsetY="0"><![CDATA[2]]></string>
+	<string id="level_tm_003"				fontName="body_font"	fontScale=".65"	offsetX="0" offsetY="0"><![CDATA[3]]></string>
+	<string id="level_tm_004"				fontName="body_font"	fontScale=".65"	offsetX="0" offsetY="0"><![CDATA[4]]></string>
+	<string id="level_tm_005"				fontName="body_font"	fontScale=".65"	offsetX="0" offsetY="0"><![CDATA[5]]></string>
+	<string id="level_tm_006"				fontName="body_font"	fontScale=".65"	offsetX="0" offsetY="0"><![CDATA[6]]></string>
+	<string id="level_tm_007"				fontName="body_font"	fontScale=".65"	offsetX="0" offsetY="0"><![CDATA[7]]></string>
+	<string id="level_tm_008"				fontName="body_font"	fontScale=".65"	offsetX="0" offsetY="0"><![CDATA[8]]></string>
+	<string id="level_tm_009"				fontName="body_font"	fontScale=".65"	offsetX="0" offsetY="0"><![CDATA[9]]></string>
+	<string id="level_tm_010"				fontName="body_font"	fontScale=".65"	offsetX="0" offsetY="0"><![CDATA[10]]></string>
+
+	<string id="coming_soon"				fontName="body_font"	fontScale=".75"	offsetX="0" offsetY="0"><![CDATA[Coming<br>Soon!]]></string>
+
+	<string id="code_copy"				fontName="body_font"	fontScale=".8"	offsetX="0" offsetY="0"><![CDATA[copy]]></string>
+	<string id="enter_code_header"		fontName="body_font"	fontScale=".6"	offsetX="0" offsetY="0"><![CDATA[Enter Code]]></string>
+	<string id="code_key_enter"			fontName="body_font"	fontScale=".5"	offsetX="0" offsetY="0"><![CDATA[Enter]]></string>
+	<string id="code_key_0"				fontName="body_font"	fontScale=".8"	offsetX="0" offsetY="0"><![CDATA[0]]></string>
+	<string id="code_key_1"				fontName="body_font"	fontScale=".8"	offsetX="0" offsetY="0"><![CDATA[1]]></string>
+	<string id="code_key_2"				fontName="body_font"	fontScale=".8"	offsetX="0" offsetY="0"><![CDATA[2]]></string>
+	<string id="code_key_3"				fontName="body_font"	fontScale=".8"	offsetX="0" offsetY="0"><![CDATA[3]]></string>
+	<string id="code_key_4"				fontName="body_font"	fontScale=".8"	offsetX="0" offsetY="0"><![CDATA[4]]></string>
+	<string id="code_key_5"				fontName="body_font"	fontScale=".8"	offsetX="0" offsetY="0"><![CDATA[5]]></string>
+	<string id="code_key_6"				fontName="body_font"	fontScale=".8"	offsetX="0" offsetY="0"><![CDATA[6]]></string>
+	<string id="code_key_7"				fontName="body_font"	fontScale=".8"	offsetX="0" offsetY="0"><![CDATA[7]]></string>
+	<string id="code_key_8"				fontName="body_font"	fontScale=".8"	offsetX="0" offsetY="0"><![CDATA[8]]></string>
+	<string id="code_key_9"				fontName="body_font"	fontScale=".8"	offsetX="0" offsetY="0"><![CDATA[9]]></string>
+	<string id="invalid_code"			fontName="body_font"	fontScale=".6"	offsetX="0" offsetY="0"><![CDATA[Invalid Code]]></string>
+	<string id="valid_code"				fontName="body_font"	fontScale=".6"	offsetX="0" offsetY="0"><![CDATA[Levels Unlocked!]]></string>
+</strings>
